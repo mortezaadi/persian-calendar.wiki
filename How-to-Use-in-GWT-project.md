@@ -13,7 +13,7 @@
 ```
       <inherits name='ir.cafebabe.calendar.GWTPersianCalendar' />
 ```
-> 3) user library! :)
+> 3) user it! :)
 # Example codes #
 
 ```
