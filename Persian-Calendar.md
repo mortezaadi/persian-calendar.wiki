@@ -1,9 +1,6 @@
 Welcome to the persian-calendar wiki!
 
-
-# Persian Calendar #
-
-Very easy to use and lightweight Persian calendar for JDK.
+an easy to use and lightweight Persian calendar for JDK.
 
   * Extending GregorianCalendar to support PersianCalendar.
   * Converting Gregorian to Persian Calendar system and vice versa.
