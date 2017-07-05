@@ -11,7 +11,7 @@ an easy to use and lightweight Persian calendar for JDK.
 supports
   * Google web toolkit (GWT)
 
-> see how to use: https://github.com/mortezaadi/persian-calendar/wiki/ExampleUsage
+> see how to use: [Example Usage](https://github.com/mortezaadi/persian-calendar/wiki/ExampleUsage)
 
 > instruction to use persian calendar in GWT:
-> https://github.com/mortezaadi/persian-calendar/wiki/How-to-Use-in-GWT-project
+> [How to use in GWT](https://github.com/mortezaadi/persian-calendar/wiki/How-to-Use-in-GWT-project)
